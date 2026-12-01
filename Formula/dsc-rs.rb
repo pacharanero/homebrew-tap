@@ -1,25 +1,25 @@
 class DscRs < Formula
   desc "Discourse CLI tool for managing multiple Discourse forums: track installs, run upgrades over SSH, manage emojis, sync topics and categories as Markdown, and more."
   homepage "https://github.com/koloki-co/dsc"
-  version "0.25.0"
+  version "0.26.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.25.0/dsc-rs-aarch64-apple-darwin.tar.xz"
-      sha256 "33d288c032a397bebcee7395fff23515591d4bf643aa268d84648a2a202387a8"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.26.0/dsc-rs-aarch64-apple-darwin.tar.xz"
+      sha256 "03d66c89011aad115b8c6f6014b3a5896e05491da5c2272482295e90e1979b7b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.25.0/dsc-rs-x86_64-apple-darwin.tar.xz"
-      sha256 "536ead7c859b7f536154f94707a23678c964397b588d7404b399e2be79cd439e"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.26.0/dsc-rs-x86_64-apple-darwin.tar.xz"
+      sha256 "c090e94c155105316780749ebc4bf6424eb25531ecef357b676477cb269fe6b0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.25.0/dsc-rs-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "641bbe3f9e231b57cd9f0f7d1626531aae89d855c913b0366d0723adc75cfa62"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.26.0/dsc-rs-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f96c302c2f7c34bb360ed2ac0000e76458e4e66ed2b83da84152e66682bbd947"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.25.0/dsc-rs-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "dfef3e459599a5cf930e928e6be4edceda51a514cadf1caa602ec949ecaae0f3"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.26.0/dsc-rs-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9b3dbcbc5548ac8adec130bb63a3ec3f05b4c8b351484b31985a9faf536a9251"
     end
   end
   license "GPL-2.0-or-later"
