@@ -1,25 +1,25 @@
 class DscRs < Formula
   desc "Discourse CLI tool for managing multiple Discourse forums: track installs, run upgrades over SSH, manage emojis, sync topics and categories as Markdown, and more."
-  homepage "https://github.com/koloki-co/dsc"
-  version "0.28.0"
+  homepage "https://dsc.koloki.co/"
+  version "0.29.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.28.0/dsc-rs-aarch64-apple-darwin.tar.xz"
-      sha256 "8f74f72a40537b41ae948ad79691317baadef68949df9b621bd431209cd31638"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.29.0/dsc-rs-aarch64-apple-darwin.tar.xz"
+      sha256 "f9a1ad6474a6e7d71559237d95d551a6a3e9e8d3aad2eb56cf27e0e6f6dabdfd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.28.0/dsc-rs-x86_64-apple-darwin.tar.xz"
-      sha256 "d0160324ea3f7f52029e796a50fde5359df6538448c7991fdc5a4e7cb7b8fbdf"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.29.0/dsc-rs-x86_64-apple-darwin.tar.xz"
+      sha256 "891a19f779a908952fccf188ad2daca2448a35facfa8b7eb1a51eb02bdbcbeb1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.28.0/dsc-rs-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4e9ed296d6b4f3f1e51e01b21f1807586591c8a2a0d1d5ad93b7ab3d984501da"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.29.0/dsc-rs-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "59a7dc115f31f371f63ed5a00a747f99b9b9e9d8aa9c97478cd8b8de06dec22c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/koloki-co/dsc/releases/download/v0.28.0/dsc-rs-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "82937964716db10c9a0ea9244995959cc36aabad6de985b7d74b22cc35e1140c"
+      url "https://github.com/koloki-co/dsc/releases/download/v0.29.0/dsc-rs-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6407aa522c301f6ad0bd9ccc5441c4b5788b48f007bb89b4bdec5d5654b89b80"
     end
   end
   license "GPL-2.0-or-later"
