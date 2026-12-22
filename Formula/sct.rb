@@ -1,26 +1,26 @@
 class Sct < Formula
   desc "Local-first SNOMED CT toolchain: RF2 → NDJSON, SQLite, Parquet, embeddings, MCP server"
-  homepage "https://github.com/pacharanero/sct"
-  version "0.31.0"
+  homepage "https://pacharanero.github.io/sct/"
+  version "0.32.0"
   license "AGPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/pacharanero/sct/releases/download/v#{version}/sct-macos-aarch64.tar.gz"
-      sha256 "f4d9aee18439f66c7d4cd9b922d304febce3c4dabf891683261fb53ae5e05c29"
+      sha256 "1e9f144a98588bb7f7c914c63989eb4221bcdab746bd4073df38274310e49d28"
     else
       url "https://github.com/pacharanero/sct/releases/download/v#{version}/sct-macos-x86_64.tar.gz"
-      sha256 "7edec0cebc47b47edb786993321155f85558f5070d179221087df43794dd8c8d"
+      sha256 "78871212db8d029b4c71d5e0f77abcf8675403f0ce9ec328a26a003160163686"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/pacharanero/sct/releases/download/v#{version}/sct-linux-aarch64.tar.gz"
-      sha256 "9d7f194dc60f5ed3f90c4bc01b766dd4b0ce6245f505efbb1ccac7d0ecd18e2d"
+      sha256 "312ebbe60908f4fa6391fdfcdf88c3ab6bd3ab55f5530cbec477ed5546ffee47"
     else
       url "https://github.com/pacharanero/sct/releases/download/v#{version}/sct-linux-x86_64.tar.gz"
-      sha256 "95250b89afab5be12ed4043edd2de3f66edb46ed1262114bc445ad4de4efb9a9"
+      sha256 "64dbe57a313baf2e7ea2bfa9dc0a9feafba9215d66da78c94fc9db77cd3d49a7"
     end
   end
 
